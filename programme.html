@@ -127,7 +127,7 @@
 <section class="section">
   <div class="wrap"><header class="section-heading"><p class="kicker">Honoured Guests</p><h2>Special Guests of Honour</h2></header>
     <div class="special-grid">
-      <span>Mr &amp; Mrs Samuel Balami</span><span>Mr &amp; Mrs Ayuba Yakubu Kwagu</span><span>Mrs Helen Jonathan Rikey</span><span>Mrs Comfort Joshua</span><span>Mrs Safiya</span><span>Miss Hyelsinta Katsala</span><span>Mr &amp; Mrs Peter Balami</span><span>Engineer Joshua Ali</span><span>John Ayuba Bwala</span>
+      <span>Mr and Mrs Samuel Balami</span><span>Mr &amp; Mrs Ayuba Yakubu Kwagu</span><span>Mrs Helen Jonathan Rikey</span><span>Mrs Comfort Joshua</span><span>Mrs Safiya Kabura</span><span>Miss Hyelsinta Katsala</span><span>Mr &amp; Mrs Peter Balami</span><span>Èngeriner Joshua Ali</span><span>John Ayuba Bwala</span><span>Engr A A Mshelbwala</span><span>Engr Solomon Y Mshelbwala</span><span>Dr Joshua Pindar</span><span>Pastor &amp; Mrs Musa Belewa</span><span>Mr &amp; Mrs Ibrahim S Mshelia</span><span>Mr &amp; Mrs Musa Inusa Malgwi</span><span>Mr &amp; Mrs Musa Mari</span><span>Mr &amp; Mrs Yusuf Mbaya</span><span>Mr Peter Mbaya</span><span>Mr &amp; Mrs Madu Garba</span><span>DPO Mrs Rahila Samaila</span><span>Mrs Rahila Barka</span><span>Mrs Lami Birma</span><span>Mrs Rhoda Yamta</span><span>Engr Paul Ngaddah</span><span>Dr Paul Umoru Biliya</span><span>Mr &amp; Mrs Pindar Anthony</span><span>Mr &amp; Mrs Tagi Kwadiya</span><span>Mr &amp; Mrs Animu Abubakar Kwari</span><span>Mr Auta Ndumari</span><span>Mr &amp; Mrs James Maina</span><span>Mr &amp; Mrs William J Bwala</span><span>Mr &amp; Mrs James D Uba</span><span>Mr Kumangar Wulfu</span><span>Engr Fori Mbaya</span><span>Dr Akilahyel Ndahi</span><span>Mr Benson Fori Ndahi</span><span>Mr Joseph Samaila</span><span>Mr Charles Nammani</span><span>Mr Simon Y Balami</span><span>Mr &amp; Mrs Simon Usman Gwory</span><span>Mr Micheal Adamu</span><span>Mr Joel Joel Peter Yamta</span><span>Abuja Sheraton Bura Meeting</span><span>Mr Usuju Phaph Mamza</span><span>Mrs Grace Usman Mshelbwala</span><span>Mrs Mercy Musa Duppe</span><span>Mrs Esther Formman</span>
     </div>
     <div class="print-row"><button class="print-button" type="button" onclick="window.print()"><i class="fa-solid fa-print"></i>Print Programme</button></div>
   </div>
@@ -140,6 +140,17 @@
 const crew=[
 [1,'Chairman Table 1','Mr. Emmanuel Fori'],[2,'Chairman Table 2','Mr Arihyel Mwajim'],[3,'Chairman Table 3','Prof. Mohammed Dauda'],[4,'Chairlady Table 1','Mrs Rose Adamson'],[5,'Chairlady Table 2','Mrs Garlinga Kalinga'],[6,'Chairlady Table 3','Mrs Ladi John'],[7,'Father of the Day 1','Mr. Sambo Fori'],[8,'Father of the Day 2','Mr Dauda Yakubu Kwagu'],[9,'Mother of the Day 1','Mrs. Gloria Andrew Joshua'],[10,'Mother of the Day 2','Mrs Charity Jones'],[11,'Special Father','Dr. Usman Y Mshelbwala\nMr. Sukuma Saleh'],[12,'Special Mother','Dr. & Mrs Angens Misari T.\nMiss Baturiya Buba\nMrs Rachel Samuel Elijah'],[13,'Best Man','Mr. Yusuf Adamu'],[14,'Chief Bridesmaid','Ms. Charity'],[15,'Grooms Men','1. Abdulqoyum Adellori\n2. Adawara John Dabawa\n3. Dominic Lawerence Hena\n4. Meduku Emmanuel\n5. Yakubu Gali\n6. Yamta Musa\n7. Mbursa Maina'],[16,'Bridal Train','1. Charity Elihu\n2. Maryamu Samuel Balami\n3. Dorcas Christopher Wabba\n4. Blessing Hamidu Anjili\n5. Ijagla Daniel\n6. Deborah Christopher Wabba\n7. Williams Aretnai'],[17,'Royal Friends','Grooms Men:\n1. Saleh Musa\n2. Yakubu Buba\n3. Joshua Alex\n4. Prince Etatuvie\n5. Monday\n6. Fatisi Johnson Bidel\n7. Toma John Musa\n8. Habib\n9. Ali\n10. Wakawa\n11. Hyelzia (DJ 19)\n\nBridal Friends:\n1. Charity Tarfa\n2. Shalom Soji-Oderinde\n3. Omotosho Mayokun\n4. Humada Augustine\n5. Happiness Thomas\n6. Rebecca Musa Ali\n7. Joy Usman\n8. Deborah Anaso\n9. Margret Jesse\n10. Nafeesa Muhammad'],[18,'Little Bride','Tabitha Isah'],[19,'Page Boy','Prince Gwamna'],[20,'Flower Girls','Miracle Ishaya and Abigail Bimbol'],[21,'MC','MC Jo'],[22,'Cake Designer','Nemmys Bite Culinary'],[23,'Deco','Desire Events / Climax Events'],[24,'Wedding Branding','G Factor / Groom'],[25,'Videography','Ericvisual Concept'],[26,'Photography','M Cube']
 ];
+crew[16][2] = [
+  'Grooms Men:',
+  '1. Saleh Musa', '2. Yakubu Buba', '3. Joshua Alex', '4. Prince Etatuvie',
+  '5. Monday', '6. Fatisi Johnson Bidel', '7. Toma John Musa', '8. Habib',
+  '9. Ali', '10. Hyelankara Wakawa', '11. Hyelzia (DJ 19)', '12. Saifur Rahman Yusuf',
+  '', 'Bridal Friends:',
+  '1. Charity Tarfa', '2. Shalom Soji-Oderinde', '3. Omotosho Mayokun',
+  '4. Humada Augustine', '5. Happiness Thomas', '6. Rebecca Musa Ali',
+  '7. Joy Usman', '8. Deborah Anaso', '9. Margret Jesse', '10. Nafeesa Muhammad'
+].join('\n');
+crew[18][2] = 'Isaac Gwamna (Prince)';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 document.getElementById('crew-table-body').innerHTML=crew.map(r=>`<tr><td>${r[0]}</td><td>${esc(r[1])}</td><td>${esc(r[2]).replaceAll('\n','<br>')}</td></tr>`).join('');
 document.getElementById('crew-mobile').innerHTML=crew.map(r=>`<article class="crew-mobile-card"><span>${esc(r[1])}</span><strong>${r[0]}. ${esc(r[2]).replaceAll('\n','<br>')}</strong></article>`).join('');
